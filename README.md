@@ -14,11 +14,11 @@ This repo serves as my organized workspace for all course requirements, includin
 
 - Reflection papersStudent Information
 
-- Name:[Your Full Name]
+- Name:Jomarie M. Patacsil
 
-- Course/Section:[Your Program & Section]
+- Course/Section:BSIT 4-A
 
-- Instructor:[Name of Instructor]
+- Instructor:Jenkielyn Torres
 
 - School Year: [2026-2027]
 
