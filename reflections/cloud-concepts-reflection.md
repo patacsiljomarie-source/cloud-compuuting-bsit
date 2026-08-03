@@ -1,7 +1,7 @@
 1. Cloud Services I Use:
     (messenger, gcash, canva)
 
- 2.Identify the models:
+2.Identify the models:
 **Messenger** is classified as SaaS and Public because it is a fully developed communication application maintained by Meta, made available to the general public, and does not require users to manage any backend infrastructure to send messages or make calls.
 
 **GCash,** from my perspective as an end user, is SaaS since I only interact with a finished mobile wallet application for sending money, paying bills, and making transactions. However, its deployment model is likely Hybrid, as it probably combines private servers to protect sensitive financial data with public cloud resources for scalability, even though this internal setup isn't visible to regular users like me.
